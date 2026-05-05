@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Aubrey&family=Unica+One&family=Unlock&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --wrapColor: #d38a37;
+  --labelColor: #4B6F7F;
+  --symbolsColor: #f5f3ef;
+  --textColor: #2D3133;
+  --inputColor: #b0e6fd;
+  --linkColor: #505E46;
+
+  --hoverColor: #544B40 ;
+  --focusColor: #37A5D4;
+
+  
+}
+
+
+html{
+  font-family: Aubrey, monospace, sans-serif;
+  color: var(--textColor);
+  text-align: center;
+}
+
+
+.loginBody {
+  min-height: 100vh;
+  background-image: url(../images/loginBackgroundTheSecond.jpg);
+  background-size: cover;
+  background-position: right;
+  overflow: hidden;
+}
+
+.signupBody {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url(../images/loginBackgroundTheSecond.jpg);
+  background-size: cover;
+  background-position: left;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+main{
+  display: contents; 
+}
+
+
+.loginWrapper {
+  box-sizing: border-box;
+  background-color: var(--wrapColor);
+  height: 100vh;
+  width: max(40%, 600px);
+  padding: 10px;
+  border-radius: 0 20px 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.signupWrapper {
+  box-sizing: border-box;
+  background-color: var(--wrapColor);
+  height: 100vh;
+  width: max(40%, 600px);
+  padding: 10px;
+  border-radius: 20px 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1{
+  color: var(--textColor);
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+
+form{
+  width: min(400px, 100%);
+  margin-top: 20px;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+form div{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+form label{
+  flex-shrink: 0;
+  height: 50px;
+  width: 50px;
+  background-color: var(--labelColor);
+  fill: #ffffff;
+  color: #ffffff;
+  border-radius: 10px 0 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+form input {
+  box-sizing: border-box;
+  flex-grow: 1;
+  min-width: 0;
+  height: 50px;
+  padding: 1em;
+  font: inherit; 
+  border-radius:0 10px 10px 0 ;
+  border: none;
+  background-color: var(--inputColor);
+  border: 2px solid var(--inputColor);
+}
+
+form input:hover {
+  border-color:var(--hoverColor) ;
+}
+
+form input:focus {
+  outline: none;
+  border-color: var(--focusColor) ;
+}
+
+div:has(input:hover) > label{ 
+  background-color: var(--hoverColor);
+}
+
+div:has(input:focus) > label{
+  background-color: var(--focusColor);
+}
+
+form button{
+  margin-top: 10px;
+  border: none;
+  border-radius: 1000px;
+  padding: 1em 4em;
+  background-color: var(--labelColor);
+  color: var(--textColor);
+  font: inherit;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+form button:hover {
+  background-color: var(--hoverColor);
+}
+
+form button:focus{
+  outline: none;
+  background-color: var(--focusColor);
+}
+
+
+a{
+  text-decoration: none;
+  color: var(--linkColor);
+}
+
+a:hover{
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: var(--hoverColor);
+}
+
+a:focus{
+  color: var(--focusColor);
+}
+
+
+#error-message {
+  color: #e2391f;
+  font-weight: bold;
+  font-size: 1.25rem;
+}

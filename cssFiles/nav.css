@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Aubrey&family=Unica+One&family=Unlock&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --backgroundColor: #FFE7A1;
+  --daBackgroundColor: #33413D;
+ 
+  --navColor: #659689;
+  --daNavColor: #6B5E5A;
+
+  --navHover: #4C5754;
+  --daNavHover: #413734;
+
+  --textColor: #10202c;
+  --daTextColor:  #e8dcc2;
+
+  --buttonColor: #305c7d;
+  --dabuttonColor: #d6c49d;
+
+  --tableBorderColor: #2B3255;
+  --daTableBorderColor: #B0E1D3;
+
+  --formLabelColor: #15393b;
+  --formInputColor: #C7BAB1;
+
+}
+
+.darkmode{
+  --backgroundColor: #33413D;
+  --daBackgroundColor: #FFE7A1;
+
+  --navColor: #6B5E5A;
+  --daNavColor: #659689;
+
+  --navHover: #413734;
+  --daNavHover: #4C5754;
+
+  --textColor:  #e8dcc2;
+  --daTextColor: #10202c;
+
+  --buttonColor: #d6c49d;
+  --dabuttonColor: #305c7d;
+
+  --tableBorderColor: #B0E1D3;
+  --daTableBorderColor: #2B3255;
+
+  --formLabelColor:#7A9FA1;
+  --formInputColor:#FACBAC;
+}
+
+html{
+  font-family: Aubrey, monospace, sans-serif;
+  text-align: center;
+}
+
+body {
+    overflow: hidden;
+    background-color: var(--backgroundColor);
+    color: var(--textColor); 
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 20% 5% 1fr 15%;
+    grid-template-rows: 10% 80% 10%;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+nav{
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  box-sizing: border-box;
+  background-color: var(--navColor);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+}
+
+nav h1{
+  margin-top: 20px;
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+nav ul {
+  list-style-type: none;
+  width: 100%;
+  margin-top: 50px;
+  margin-bottom: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+nav ul li{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  flex-grow: 1;
+  min-width: 0;
+  height: 50px;
+
+}
+
+nav ul li:hover{
+  background-color: var(--navHover);
+}
+
+
+nav ul li a {
+  display: block;
+  text-decoration: none;
+  color: var(--textColor);
+  font-size: 20px;
+  width: 100%;
+  height: 100%;
+  padding: 1em;
+
+}
+
+nav button{
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  padding: 1em 2em;
+  background-color: var(--buttonColor);
+  color: var(--daTextColor);
+  font: inherit;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+nav button:hover {
+  background-color: var(--daNavHover);
+}
+
+
+
+
+.validation-links{
+  grid-column: 4;
+  grid-row: 1;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+.validation-links ul{
+  width: 100%;
+  height: 100%;
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  margin: 20px;
+
+}
+
+.validation-links ul li{
+  border-radius: 10px;
+  background-color: var(--navColor);
+  box-sizing: border-box;
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.validation-links ul li:hover{
+  background-color: var(--navHover);
+}
+
+.validation-links ul li a{
+  display: block;
+  text-decoration: none;
+  color: var(--textColor);
+  font-size: 20px;
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+}

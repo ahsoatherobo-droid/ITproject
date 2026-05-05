@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>booking</title>
+
+  <link rel="stylesheet" href="cssFiles/nav.css">
+  <link rel="stylesheet" href="cssFiles/booking.css">
+  <script type="text/javascript" src="jsFiles/booking.js" defer></script>
+  <script src="jsFiles/main.js" defer></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <h1>booking</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="search.html" >Search</a></li>
+      <li><a href="aboutUs.html">about us</a></li>
+      <li><a href="contactUs.html">contact us</a></li>
+    </ul>
+    <button id="theme-toggle">Toggle Theme</button>
+  </nav>
+
+  <main class="booking-wrap">
+    <h1>choose your booking</h1>
+    <p id="booking-error"></p>
+
+    <form id="booking-form">
+      <div>
+        <label for="num-of-people-input">
+          <span>enter number of people</span>
+        </label>
+        <input type="number" name="num-of-people" id="num-of-people-input" placeholder="number of people">
+      </div>
+      <div>
+        <label for="date-input">
+          <span>reserve date</span>
+        </label>
+        <input type="date" name="date" id="date-input" placeholder="date">
+      </div>
+      <div>
+        <label for="time-input">
+          <span>enter time</span>
+        </label>
+        <input type="time" name="time" id="time-input" placeholder="time">
+      </div>
+      <button type="submit">book your table</button>
+    </form>
+  </main>
+  <section class="validation-links">
+    <ul>
+      <li><a href="loginPage.html">login</a></li>
+      <li><a href="signInPage.html">signin</a></li>
+    </ul>
+  </section>
+</body>
+</html>

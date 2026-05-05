@@ -1,0 +1,50 @@
+
+.table-wrapper{
+  grid-column: 3;
+  grid-row: 1 / span 3;
+  overflow-y: auto;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+thead{
+  font-size: 1.75rem;
+  text-align: center;
+}
+
+th {
+  border: 1px solid var(--tableBorderColor);
+  padding: 8px 16px;
+  position: sticky;
+  background-color: var(--daTableBorderColor);
+  top: 0;
+}
+
+tbody{
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+td {
+    border: 1px solid var(--tableBorderColor);
+    padding: 8px 16px;
+    text-align: center;
+    height: 20px;
+    width: 20px;
+}
+
+.food-image{
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+.food-image img{
+  width:100%;
+  height: 100%; 
+}

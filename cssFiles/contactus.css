@@ -1,0 +1,84 @@
+
+.contact-us-main{
+  grid-column: 3;
+  grid-row:1 / span 3 ;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.contact-details{
+  background-color: var(--formLabelColor);
+  color: var(--daTextColor);
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* form */
+.contact-us-main form h2{
+  color: var(--daTextColor);
+}
+
+.contact-us-main form{
+  background-color: var(--formLabelColor);
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-us-main form label{
+  font-size: 20px;
+  color: var(--daTextColor);
+}
+
+.contact-us-main form input{
+  box-sizing: border-box;
+  padding: 10px;
+  background-color: var(--formInputColor);
+  border: none;
+  border: 5px solid var(--formInputColor);
+  border-radius: 10px 10px 10px 10px;
+  height: 50px;
+  padding: 1em;
+  font: inherit; 
+}
+
+.contact-us-main form input:hover{
+  border-color: var(--daNavHover);
+}
+
+.contact-us-main form textarea{
+  box-sizing: border-box;
+  padding: 10px;
+  background-color: var(--formInputColor);
+  border: none;
+  border: 5px solid var(--formInputColor);
+  border-radius: 10px 10px 10px 10px;
+  height: 100px;
+  padding: 1em;
+  font: inherit;
+}
+
+.contact-us-main form textarea:hover{
+  border-color: var(--daNavHover);
+}
+
+.contact-us-main form button{
+  background-color: var(--dabuttonColor);
+  color: var(--textColor);
+  font: inherit;
+  border: none;
+  border-radius: 10px;
+  width: 100px;
+  height: 50px;
+}
+
+.contact-us-main form button:hover{
+  background-color: var(--navHover);
+}

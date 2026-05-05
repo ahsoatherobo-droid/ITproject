@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>search page</title>
+  <link rel ="stylesheet" href="cssFiles/nav.css">
+  <link  rel="stylesheet" href ="cssFiles/search.css">
+  <script src="jsFiles/main.js" defer></script>
+</head>
+
+<body>
+  <nav>
+    <h1>search</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="booking.html">Booking</a></li>
+      <li><a href="search.html" >Search</a></li>
+      <li><a href="aboutUs.html">about us</a></li>
+      <li><a href="contactUs.html">contact us</a></li>
+    </ul>
+    <button id="theme-toggle">Toggle Theme</button>
+  </nav>
+
+  <section class="search-container" style="padding: 50px; text-align: center;">
+     <h2 style="margin-bottom: 20px;">Find Your Favorite Dish</h2>
+    
+    <input type="text" id="searchInput" placeholder="Search for your favorite dish..." style="width: 80%; padding: 15px; margin-bottom: 30px; border-radius: 25px; border: none; font-size: 18px;">
+    <div id="dishesGrid" class="grid-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px;"> 
+      <div class="dish-card" data-name="chicken shwarma" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🌯chicken shwarma - $10</div>
+      <div class="dish-card" data-name="meat shwarma" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🌭meat shwarma -$10</div>
+       <div class="dish-card" data-name="arabic shwarma meal" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🥗arabic shwarma meal-$11</div>
+      <div class="dish-card" data-name="potatoes" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🍟potatoes- $5</div>
+      <div class="dish-card" data-name="meat" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🥩meat-$25</div>
+        <div class="dish-card" data-name="chicken" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🍗chicken-$20</div>
+      <div class="dish-card" data-name="Juice" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🍹Juice-3$</div>
+      <div class="dish-card" data-name="Water" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🫗Water-2$</div>
+      <div class="dish-card" data-name="Coffee" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">☕Coffee-5$</div>
+      <div class="dish-card" data-name="Ice coffee" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🧋Ice coffee-6$</div>
+      <div class="dish-card" data-name="Big cola" style="background: #ffffff; padding: 20px; border-radius: 10px; color: #333; font-weight: bold;">🥤Big cola-5$</div>
+    </div>
+  </section>
+
+  <section class="validation-links">
+    <ul>
+      <li><a href="loginPage.html">login</a></li>
+      <li> <a href="signInPage.html">signup</a></li>
+    </ul>
+  </section >
+</body>
+</html>

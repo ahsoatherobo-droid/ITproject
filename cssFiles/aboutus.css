@@ -1,0 +1,35 @@
+
+.about-us{
+  grid-column: 2 / span 2;
+  grid-row: 1 / span 3;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.location{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+
+.location iframe{
+  border: 5px solid #305c7d;
+  border-radius: 50px;
+  width: 400px;
+  height: 400px;
+}
+
+.location-discrption{
+  text-align: left;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.location-discrption h2{
+  font-size: 40px;
+}
